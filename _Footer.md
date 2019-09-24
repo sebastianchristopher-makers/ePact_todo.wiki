@@ -1,1 +1,1 @@
-![ePact logo](https://i.imgur.com/XkfMgIel.png))
+![ePact](https://i.imgur.com/XkfMgIe.png)
