@@ -48,6 +48,7 @@
 </details>
 
 # Project Information
+- [Features](https://github.com/sebastianchristopher/ePact_todo/wiki/Features)
 - [Setup](https://github.com/sebastianchristopher/acebook-ePact/blob/master/README.md)
 
 # Team Tools
